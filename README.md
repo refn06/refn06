@@ -1,6 +1,6 @@
 # Hi, I'm Refina! 👋
 
-**Data Analytics | Machine Learning | Artificial Intelligence**
+**Data Science | Machine Learning | Artificial Intelligence**
 
 I'm a final-year Information Systems student at Universitas Gunadarma with a strong interest in Data Science, Data Analytics, and Artificial Intelligence.
 
