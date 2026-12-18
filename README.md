@@ -10,8 +10,8 @@
 
 I enjoy exploring data, developing machine learning models, and building AI-powered solutions to address real-world problems. Through academic projects, research, and teaching experiences, I'm continuously developing my technical and analytical skills.
 
-- 📊 Interested in Data Analytics and Data Science
-- 🤖 Exploring Machine Learning, Deep Learning, and AI
+- 👩‍🏫 Teaching Assistant at HPC DGX Lab and LePKom
+- 🔬 Involved in AI/ML research and technical projects
 
 ## 🛠️ Tech Stack
 
@@ -39,7 +39,7 @@ I enjoy exploring data, developing machine learning models, and building AI-powe
 - [**Waste Classification**](https://github.com/refn06/waste-classification) — Organic and inorganic waste classification using CLIP embeddings and Logistic Regression.
 - [**Self Order App – Backend**](https://github.com/refn06/selfOrderApp_Backend) — RESTful backend for a self-service ordering system built with Java Spring Boot.
 
-**Malaria Parasite Classification**
+- **Malaria Parasite Classification**
 > Developed an EfficientNetV2B0-based classification model using transfer learning and Bayesian optimization, resulting in a publication in JCSE (SINTA 4).
 
 ## 📫 Let's Connect!
