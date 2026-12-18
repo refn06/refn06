@@ -5,16 +5,12 @@
 </h3>
 
 <p align="center">
-  Information Systems Student at Universitas Gunadarma
-</p>
-
-<p align="center">
   <a href="https://linkedin.com/in/refina-nur-zahwa">LinkedIn</a>
   &nbsp;•&nbsp;
   <a href="mailto:refinanurzahwa@gmail.com">Email</a>
 </p>
 
-I enjoy exploring data, developing machine learning models, and building AI-powered solutions to address real-world problems. Through academic projects, research, and teaching experiences, I'm continuously developing my technical and analytical skills.
+I'm a third-year Information Systems student at Universitas Gunadarma with a strong interest in Data Science, Data Analytics, and Artificial Intelligence. I enjoy exploring data, developing machine learning models, and building AI-powered solutions to address real-world problems. Through academic projects, research, and teaching experiences, I'm continuously developing my technical and analytical skills.
 
 - 👩‍🏫 Teaching Assistant at HPC DGX Lab and LePKom
 - 🔬 Involved in AI/ML research and technical projects
