@@ -33,12 +33,9 @@ I enjoy exploring data, developing machine learning models, and building AI-powe
 
 ## 🚀 Selected Projects
 
-## 🚀 Selected Projects
-
 - [**Asphalt Distress Detector**](https://github.com/refn06/Asphalt-distress-detector) — YOLOv9c-based detection and classification of asphalt pavement defects.
 - [**Waste Classification**](https://github.com/refn06/waste-classification) — Organic and inorganic waste classification using CLIP embeddings and Logistic Regression.
 - [**Self Order App – Backend**](https://github.com/refn06/selfOrderApp_Backend) — RESTful backend for a self-service ordering system built with Java Spring Boot.
-
 - **Malaria Parasite Classification**
 > Developed an EfficientNetV2B0-based classification model using transfer learning and Bayesian optimization, resulting in a publication in JCSE (SINTA 4).
 
