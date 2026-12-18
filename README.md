@@ -33,27 +33,17 @@ I enjoy exploring data, developing machine learning models, and building AI-powe
 
 ## 🚀 Selected Projects
 
-**Asphalt Pavement Distress Detection**
-> Developed an end-to-end YOLOv9-based computer vision system for asphalt distress detection, from data preprocessing to Streamlit deployment.
+## 🚀 Selected Projects
 
-**AI-Based Waste Classification**
-> Built an image classification model using CLIP embeddings and Logistic Regression, achieving a 0.98 Macro F1-score.
-
-**Concrete Defect Detection**
-> Explored deep learning and computer vision techniques to identify defects in concrete surfaces.
+- [**Asphalt Distress Detector**](https://github.com/refn06/Asphalt-distress-detector) — YOLOv9c-based detection and classification of asphalt pavement defects.
+- [**Waste Classification**](https://github.com/refn06/waste-classification) — Organic and inorganic waste classification using CLIP embeddings and Logistic Regression.
+- [**Self Order App – Backend**](https://github.com/refn06/selfOrderApp_Backend) — RESTful backend for a self-service ordering system built with Java Spring Boot.
 
 **Malaria Parasite Classification**
 > Developed an EfficientNetV2B0-based classification model using transfer learning and Bayesian optimization, resulting in a publication in JCSE (SINTA 4).
-
-**Self Order App**
-> Led a team in developing a web-based self-ordering application using Java and Next.js.
 
 ## 📫 Let's Connect!
 
 - **LinkedIn:** [Refina Nur Zahwa](https://linkedin.com/in/refina-nur-zahwa)
 - **Email:** refinanurzahwa@gmail.com
 - **GitHub:** [@refn06](https://github.com/refn06)
-
----
-
-*Always learning, building, and turning data into meaningful insights.*
