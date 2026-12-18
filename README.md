@@ -1,26 +1,17 @@
-# Hi, I'm Refina! 👋
+<h1 align="center">Hi, I'm Refina! 👋</h1>
 
-**Data Science | Machine Learning | Artificial Intelligence**
+<h3 align="center">
+  Data Analytics | Machine Learning | Artificial Intelligence
+</h3>
 
-I'm a final-year Information Systems student at Universitas Gunadarma with a strong interest in Data Science, Data Analytics, and Artificial Intelligence.
+<p align="center">
+  Information Systems Student at Universitas Gunadarma
+</p>
 
 I enjoy exploring data, developing machine learning models, and building AI-powered solutions to address real-world problems. Through academic projects, research, and teaching experiences, I'm continuously developing my technical and analytical skills.
 
-- 🎓 Information Systems Student at Universitas Gunadarma
 - 📊 Interested in Data Analytics and Data Science
 - 🤖 Exploring Machine Learning, Deep Learning, and AI
-- 👩‍🏫 Teaching Assistant at HPC DGX Lab and LePKom
-
-## 💼 Experience
-
-**DGX Assistant — HPC, Universitas Gunadarma**
-- Mentoring students in Python and applied Machine Learning.
-- Supporting academic and laboratory activities using NVIDIA DGX.
-- Developing AI/ML models and co-authoring learning modules.
-
-**Data Science Course Assistant — LePKom, Universitas Gunadarma**
-- Guiding students through hands-on Data Science sessions using CRISP-DM.
-- Supporting technical mentorship for Associate Data Scientist certification candidates.
 
 ## 🛠️ Tech Stack
 
@@ -43,42 +34,19 @@ I enjoy exploring data, developing machine learning models, and building AI-powe
 ## 🚀 Selected Projects
 
 **Asphalt Pavement Distress Detection**
-- Developed an end-to-end computer vision pipeline using YOLOv9.
-- Covered data preprocessing, model training, evaluation, and Streamlit deployment.
+> Developed an end-to-end YOLOv9-based computer vision system for asphalt distress detection, from data preprocessing to Streamlit deployment.
 
 **AI-Based Waste Classification**
-- Developed an image classification system using CLIP embeddings and Logistic Regression.
-- Achieved a 0.98 Macro F1-score in distinguishing organic and inorganic waste.
+> Built an image classification model using CLIP embeddings and Logistic Regression, achieving a 0.98 Macro F1-score.
 
 **Concrete Defect Detection**
-- Explored computer vision and deep learning approaches for concrete defect detection.
+> Explored deep learning and computer vision techniques to identify defects in concrete surfaces.
 
 **Malaria Parasite Classification**
-- Applied transfer learning using EfficientNetV2B0 and Bayesian hyperparameter optimization.
-- Published research in the Journal of Computer Science and Engineering (JCSE), SINTA 4.
+> Developed an EfficientNetV2B0-based classification model using transfer learning and Bayesian optimization, resulting in a publication in JCSE (SINTA 4).
 
 **Self Order App**
-- Led a team in developing a web-based self-ordering application using Java and Next.js.
-
-## 📚 Research & Publications
-
-**Malaria Parasite Classification from Microscopic Images using EfficientNetV2B0 with Bayesian Optimization**
-
-- Published in Journal of Computer Science and Engineering (JCSE).
-- SINTA 4 publication, August 2025.
-
-## 🏆 Achievements
-
-- Top 10 Finalist — International Business Pitch Fest 2025.
-- Finalist — Competitive Programming, TechnoFair 12.0 (2025).
-- Participant — GEMASTIK XIX, Data Mining (2026).
-
-## 🌱 Currently Exploring
-
-- Advanced Data Analytics and Data Visualization.
-- Machine Learning and Deep Learning.
-- Computer Vision and Generative AI.
-- AI Agents and Model Deployment.
+> Led a team in developing a web-based self-ordering application using Java and Next.js.
 
 ## 📫 Let's Connect!
 
