@@ -15,24 +15,6 @@ I'm a third-year Information Systems student at Universitas Gunadarma with a str
 - 👩‍🏫 Teaching Assistant at HPC DGX Lab and LePKom
 - 🔬 Involved in AI/ML research and technical projects
 
-## 🛠️ Tech Stack
-
-**Programming & Data Analytics**
-
-`Python` `SQL` `Pandas` `NumPy` `Excel` `EDA` `Power BI` `Looker Studio`
-
-**Machine Learning & Deep Learning**
-
-`Scikit-learn` `TensorFlow` `Keras` `PyTorch` `Hugging Face`
-
-**Computer Vision & AI**
-
-`OpenCV` `YOLO` `EfficientNet` `MobileNetV3` `MediaPipe` `CLIP`
-
-**Tools & Platforms**
-
-`Jupyter Notebook` `Google Colab` `Streamlit` `Google Sheets` `NVIDIA DGX`
-
 ## 🚀 Selected Projects
 
 - [**Asphalt Distress Detector**](https://github.com/refn06/Asphalt-distress-detector) — YOLOv9c-based detection and classification of asphalt pavement defects.
